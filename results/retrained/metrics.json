@@ -1,0 +1,102 @@
+{
+  "seed": 42,
+  "tensorflow_version": "2.21.0",
+  "epochs": 5,
+  "batch_size": 32,
+  "best_epoch": 2,
+  "train_size": 7185,
+  "validation_size": 1797,
+  "test_size": 2246,
+  "labels": [
+    "earnings",
+    "acquisitions",
+    "finance",
+    "commodities",
+    "economy"
+  ],
+  "test_accuracy": 0.7880676758682101,
+  "macro_f1": 0.7196502161951077,
+  "majority_baseline_test_accuracy": 0.3619768477292965,
+  "classification_report": {
+    "earnings": {
+      "precision": 0.8797687861271676,
+      "recall": 0.9360393603936039,
+      "f1-score": 0.9070321811680572,
+      "support": 813.0
+    },
+    "acquisitions": {
+      "precision": 0.7874493927125507,
+      "recall": 0.820675105485232,
+      "f1-score": 0.8037190082644629,
+      "support": 474.0
+    },
+    "finance": {
+      "precision": 0.6836363636363636,
+      "recall": 0.7121212121212122,
+      "f1-score": 0.6975881261595547,
+      "support": 264.0
+    },
+    "commodities": {
+      "precision": 0.7658643326039387,
+      "recall": 0.7306889352818372,
+      "f1-score": 0.7478632478632479,
+      "support": 479.0
+    },
+    "economy": {
+      "precision": 0.5290322580645161,
+      "recall": 0.37962962962962965,
+      "f1-score": 0.4420485175202156,
+      "support": 216.0
+    },
+    "accuracy": 0.7880676758682101,
+    "macro avg": {
+      "precision": 0.7291502266289074,
+      "recall": 0.7158308485823031,
+      "f1-score": 0.7196502161951077,
+      "support": 2246.0
+    },
+    "weighted avg": {
+      "precision": 0.7792088238318604,
+      "recall": 0.7880676758682101,
+      "f1-score": 0.7819466669741633,
+      "support": 2246.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      761,
+      24,
+      13,
+      12,
+      3
+    ],
+    [
+      50,
+      389,
+      4,
+      19,
+      12
+    ],
+    [
+      19,
+      11,
+      188,
+      22,
+      24
+    ],
+    [
+      23,
+      64,
+      8,
+      350,
+      34
+    ],
+    [
+      12,
+      6,
+      62,
+      54,
+      82
+    ]
+  ]
+}
